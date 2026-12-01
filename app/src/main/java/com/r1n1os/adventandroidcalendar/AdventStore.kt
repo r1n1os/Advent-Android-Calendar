@@ -17,6 +17,7 @@ class AdventStore(context: Context) {
         private set
 
     /** Preview mode unlocks every door so the app can be tried outside of December. */
+    @set:JvmName("setPreviewInternal")
     var preview by mutableStateOf(prefs.getBoolean("preview", false))
         private set
 
@@ -41,4 +42,11 @@ class AdventStore(context: Context) {
         val today = LocalDate.now()
         return today.month == Month.DECEMBER && today.dayOfMonth >= day
     }
+
+    /** Returns true if the current date is after December 24th (or outside December). */
+    val isAfter24th: Boolean
+        get() {
+            val today = LocalDate.now()
+            return today.month != Month.DECEMBER || today.dayOfMonth > 24
+        }
 }

@@ -126,12 +126,14 @@ private fun Header(store: AdventStore) {
             Text("Droid Advent", color = Color.White, fontSize = 26.sp, fontWeight = FontWeight.Bold)
             Text("Open a door each day, 1 to 24 December", color = Color(0xFF9FB3D1), fontSize = 12.sp)
         }
-        if (store.preview) {
-            TextButton(onClick = { store.reset() }) { Text("Reset", color = Gold) }
-        }
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Switch(checked = store.preview, onCheckedChange = { store.setPreview(it) })
-            Text("Preview all", color = Color(0xFF9FB3D1), fontSize = 10.sp)
+        if (store.isAfter24th) {
+            if (store.preview) {
+                TextButton(onClick = { store.reset() }) { Text("Reset", color = Gold) }
+            }
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Switch(checked = store.preview, onCheckedChange = { store.setPreview(it) })
+                Text("Preview all", color = Color(0xFF9FB3D1), fontSize = 10.sp)
+            }
         }
     }
 }
