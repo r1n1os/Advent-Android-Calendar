@@ -4,7 +4,7 @@ A fun, Claude-made Android advent calendar built with Jetpack Compose. Open one 
 
 ![Droid Advent preview](example/preview.gif)
 
-_The animation is an illustrative mockup of the app, not a screen recording._
+_The animation is an illustrative mockup of the app_
 
 ## Features
 
