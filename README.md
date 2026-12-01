@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="example/app_icon.png" alt="Droid Advent app icon" width="120">
-</p>
+ ![Droid Advent: an Android advent calendar](example/banner.gif)
 
 # Droid Advent
 
