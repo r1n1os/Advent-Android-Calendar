@@ -1,4 +1,8 @@
-# Droid Advent ![Droid Advent preview](example/app_icon.png)
+<p align="center">
+  <img src="example/app_icon.png" alt="Droid Advent app icon" width="120">
+</p>
+
+# Droid Advent
 
 A fun, Claude-made Android advent calendar built with Jetpack Compose. Open one door a day from 1 to 24 December and reveal a Christmas-themed Android figure. Every figure you open is added to a collection you can browse.
 
